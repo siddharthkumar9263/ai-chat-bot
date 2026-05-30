@@ -1,0 +1,17 @@
+# AI Chatbot Flask Application Requirements
+# Install all dependencies using: pip install -r requirements.txt
+
+# Web Framework
+Flask==2.3.3
+Flask-SQLAlchemy==3.0.5
+
+# Database
+SQLAlchemy==2.0.20
+
+# Utilities
+python-dotenv==1.0.0
+requests==2.31.0
+
+# Production Server (optional, for deployment)
+gunicorn==21.2.0
+Werkzeug==2.3.7
